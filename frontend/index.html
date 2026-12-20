@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Consent Paradox — Privacy-First E-Commerce</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+    <header class="navbar" id="navbar">
+        <div class="container navbar-inner">
+            <a href="#/" class="brand" aria-label="Consent Paradox Home">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 28 28" fill="none">
+                        <path d="M14 2.5L23.5 6.5V13.5C23.5 19.2 19.4 23.6 14 25.5C8.6 23.6 4.5 19.2 4.5 13.5V6.5L14 2.5Z" stroke="currentColor" stroke-width="2" fill="none"/>
+                        <path d="M10.5 14L12.9 16.4L17.8 11.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </span>
+                <span class="brand-text">
+                    <strong>Consent Paradox</strong>
+                    <small>Privacy-first store</small>
+                </span>
+            </a>
+
+            <nav class="nav-links" aria-label="Primary">
+                <a href="#/" data-nav="catalog">Shop</a>
+                <a href="#/consent" data-nav="consent">Privacy &amp; Consent</a>
+                <a href="#/orders" data-nav="orders" id="nav-orders-link" class="hidden">Orders</a>
+                <a href="#/admin" data-nav="admin">Admin</a>
+                <a href="#/auditor" data-nav="auditor">Auditor</a>
+            </nav>
+
+            <div class="nav-actions" id="nav-actions">
+                <a href="#/consent" class="consent-pill consent-guest" id="nav-consent-pill" title="View consent mode">
+                    <span class="dot"></span>
+                    <span id="nav-consent-label">Guest Mode</span>
+                </a>
+                <a href="#/cart" class="cart-btn" aria-label="Shopping cart">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M6 6h15l-1.5 9h-12z"/>
+                        <path d="M6 6l-1-3H2"/>
+                        <circle cx="9.5" cy="19.5" r="1.4"/>
+                        <circle cx="17.5" cy="19.5" r="1.4"/>
+                    </svg>
+                    <span class="cart-badge" id="nav-cart-count">0</span>
+                </a>
+                <div id="nav-auth-slot" class="nav-auth-slot"></div>
+            </div>
+        </div>
+    </header>
+
+    <main id="app" class="main-content" tabindex="-1">
+        <div class="container">
+            <div class="loading-panel">
+                <div class="spinner" aria-hidden="true"></div>
+                <p>Loading Consent Paradox...</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div>
+                <strong>Consent Paradox</strong>
+                <p>Pseudonymous identity, separated personal information, explicit consent before checkout.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#/">Catalog</a>
+                <a href="#/consent">Consent Modes</a>
+                <a href="#/cart">Cart</a>
+                <a href="#/orders">Orders</a>
+                <a href="#/admin">Admin</a>
+                <a href="#/auditor">Auditor</a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="modal-root" class="modal-root" aria-live="polite"></div>
+    <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="/js/utils.js"></script>
+    <script src="/js/api.js"></script>
+    <script src="/js/cart.js"></script>
+    <script src="/js/privacyDashboards.js"></script>
+    <script src="/js/app.js"></script>
+</body>
+</html>

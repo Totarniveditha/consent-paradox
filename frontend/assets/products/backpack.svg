@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#eff1f0"/>
+  <circle cx="200" cy="150" r="96" fill="#e1e6e4"/>
+  <path d="M174 78 C174 58 226 58 226 78" stroke="#1e293b" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <path d="M138 92 C138 78 152 72 168 72 L232 72 C248 72 262 78 262 92 L270 212 C271 224 261 234 248 234 L152 234 C139 234 129 224 130 212 Z" fill="#2d3a45"/>
+  <path d="M138 92 C138 78 152 72 168 72 L232 72 C248 72 262 78 262 92 L262 142 C240 154 160 154 138 142 Z" fill="#3a4a58"/>
+  <rect x="190" y="138" width="20" height="24" rx="4" fill="#b45309"/>
+  <circle cx="200" cy="150" r="3" fill="#fef3c7"/>
+  <rect x="158" y="182" width="84" height="32" rx="6" fill="#24303a" stroke="#475569" stroke-width="1.5"/>
+  <text x="200" y="264" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" letter-spacing="2" fill="#475569">VAULT · 20L PACK</text>
+</svg>

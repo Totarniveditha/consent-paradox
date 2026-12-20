@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#eef1f5"/>
+  <circle cx="200" cy="150" r="96" fill="#e1e6ed"/>
+  <rect x="88" y="128" width="46" height="44" rx="5" fill="#cbd2d9" stroke="#9aa5b1" stroke-width="2"/>
+  <rect x="98" y="136" width="12" height="10" rx="2" fill="#64748b"/>
+  <rect x="98" y="154" width="12" height="10" rx="2" fill="#64748b"/>
+  <rect x="134" y="114" width="136" height="72" rx="14" fill="#1e293b"/>
+  <rect x="148" y="128" width="108" height="44" rx="8" fill="#0f172a"/>
+  <path d="M190 138 L206 138 L198 150 L210 150 L192 164 L198 153 L187 153 Z" fill="#14b8a6"/>
+  <rect x="270" y="128" width="42" height="44" rx="5" fill="#334155"/>
+  <rect x="279" y="146" width="24" height="8" rx="2" fill="#0f172a"/>
+  <line x1="168" y1="150" x2="178" y2="150" stroke="#ef4444" stroke-width="2" stroke-linecap="round"/>
+  <line x1="173" y1="145" x2="173" y2="155" stroke="#ef4444" stroke-width="2" stroke-linecap="round" transform="rotate(45 173 150)"/>
+  <text x="200" y="256" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" letter-spacing="2" fill="#475569">DATA BLOCKER · DUO</text>
+</svg>
